@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover ideas and inspiration on Pinterest.">
+  <title>Pinterest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <span class="brand-mark">P</span>
+      <span class="brand-name">Pinterest</span>
+    </a>
+
+    <nav class="main-nav">
+      <a class="nav-link active" href="#home" data-page="home">Home</a>
+      <a class="nav-link" href="#explore" data-page="explore">Explore</a>
+    </nav>
+
+    <form class="search-form" id="search-form">
+      <span class="search-icon">⌕</span>
+      <input id="site-search" type="search" placeholder="Search for ideas">
+    </form>
+
+    <div class="header-actions">
+      <a class="button button-dark create-button" href="#signup">＋ Create</a>
+      <a class="profile-link" href="#profile">
+        <span class="mini-avatar">S</span>
+      </a>
+      <a class="button button-light header-login" href="#login">Log in</a>
+    </div>
+  </header>
+
+  <!-- HOME PAGE -->
+  <main>
+
+    <section class="page-view active" id="home">
+      <div class="page-content">
+        <section class="hero">
+          <p class="eyebrow">Find your inspiration</p>
+          <h1>Discover ideas<br>that inspire you.</h1>
+          <p class="section-description">
+            Save the ideas you love and find inspiration for every part of life.
+          </p>
+          <a href="#explore" class="button button-red">Explore ideas</a>
+        </section>
+
+        <section class="gallery-section">
+          <div class="section-title-row">
+            <h2>Ideas for your next inspiration</h2>
+            <a href="#explore" class="text-link">Explore all →</a>
+          </div>
+
+          <div class="pin-gallery">
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=85" alt="Fashion inspiration">
+              <p class="pin-caption">A little everyday glamour</p>
+              <button class="save-button">Save</button>
+            </article>
+
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=85" alt="Green forest">
+              <p class="pin-caption">A walk among the trees</p>
+              <button class="save-button">Save</button>
+            </article>
+
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=700&q=85" alt="Fresh food">
+              <p class="pin-caption">Colorful food for good days</p>
+              <button class="save-button">Save</button>
+            </article>
+
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=85" alt="Mountains">
+              <p class="pin-caption">A view to remember</p>
+              <button class="save-button">Save</button>
+            </article>
+
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=85" alt="Art supplies">
+              <p class="pin-caption">Make something just because</p>
+              <button class="save-button">Save</button>
+            </article>
+
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=700&q=85" alt="Home interior">
+              <p class="pin-caption">Your own cozy retreat</p>
+              <button class="save-button">Save</button>
+            </article>
+
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=85" alt="Landscape">
+              <p class="pin-caption">A new place to daydream</p>
+              <button class="save-button">Save</button>
+            </article>
+
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=85" alt="Flowers">
+              <p class="pin-caption">Flowers for your Friday</p>
+              <button class="save-button">Save</button>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- EXPLORE PAGE -->
+    <section class="page-view" id="explore">
+      <div class="page-content">
+        <section class="explore-heading">
+          <p class="eyebrow">Fresh ideas, picked for you</p>
+          <h1>Explore Ideas</h1>
+          <p class="section-description">A few paths to something wonderful.</p>
+        </section>
+
+        <section class="category-grid">
+          <a class="category-card" href="#gallery"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=650&q=85" alt=""><span>Fashion</span></a>
+          <a class="category-card" href="#gallery"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=650&q=85" alt=""><span>Nature</span></a>
+          <a class="category-card" href="#gallery"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=650&q=85" alt=""><span>Food</span></a>
+          <a class="category-card" href="#gallery"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=650&q=85" alt=""><span>Travel</span></a>
+          <a class="category-card" href="#gallery"><img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=650&q=85" alt=""><span>Art</span></a>
+          <a class="category-card" href="#gallery"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=650&q=85" alt=""><span>Photography</span></a>
+          <a class="category-card" href="#gallery"><img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=650&q=85" alt=""><span>Interior Design</span></a>
+        </section>
+
+        <section class="gallery-section" id="gallery">
+          <div class="section-title-row">
+            <h2>Ideas worth saving</h2>
+          </div>
+          <div class="pin-gallery">
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=85" alt="Fashion">
+              <p class="pin-caption">A little everyday glamour</p>
+              <button class="save-button">Save</button>
+            </article>
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=85" alt="Forest">
+              <p class="pin-caption">A walk among the trees</p>
+              <button class="save-button">Save</button>
+            </article>
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=700&q=85" alt="Food">
+              <p class="pin-caption">Colorful food for good days</p>
+              <button class="save-button">Save</button>
+            </article>
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=85" alt="Mountains">
+              <p class="pin-caption">A view to remember</p>
+              <button class="save-button">Save</button>
+            </article>
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=85" alt="Art">
+              <p class="pin-caption">Make something just because</p>
+              <button class="save-button">Save</button>
+            </article>
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=700&q=85" alt="Interior">
+              <p class="pin-caption">Your own cozy retreat</p>
+              <button class="save-button">Save</button>
+            </article>
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=85" alt="Landscape">
+              <p class="pin-caption">A new place to daydream</p>
+              <button class="save-button">Save</button>
+            </article>
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=85" alt="Flowers">
+              <p class="pin-caption">Flowers for your Friday</p>
+              <button class="save-button">Save</button>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- LOGIN PAGE -->
+    <section class="page-view auth-page" id="login">
+      <main class="auth-card">
+        <a class="auth-brand" href="#home"><span class="brand-mark">P</span></a>
+        <h1>Welcome to Pinterest</h1>
+        <p class="auth-subtitle">Find new ideas to try</p>
+
+        <form class="auth-form" id="login-form">
+          <label for="login-email">Email</label>
+          <input id="login-email" type="email" placeholder="Email address" required>
+
+          <label for="login-password">Password</label>
+          <input id="login-password" type="password" placeholder="Password" required>
+
+          <a class="forgot-link" href="#signup">Forgot your password?</a>
+          <button class="button button-red button-full" type="submit">Log in</button>
+        </form>
+
+        <div class="or-divider"><span>OR</span></div>
+        <button class="button button-google button-full" type="button">G Continue with Google</button>
+
+        <p class="terms-copy">
+          By continuing, you agree to Pinterest's Terms of Service and Privacy Policy.
+        </p>
+        <p class="auth-switch">Not on Pinterest yet? <a href="#signup">Sign up</a></p>
+      </main>
+    </section>
+
+    <!-- SIGNUP PAGE -->
+    <section class="page-view auth-page" id="signup">
+      <main class="auth-card signup-card">
+        <a class="auth-brand" href="#home"><span class="brand-mark">P</span></a>
+        <h1>Create your account</h1>
+        <p class="auth-subtitle">Discover ideas that inspire you</p>
+
+        <form class="auth-form" id="signup-form">
+          <label for="signup-name">Full name</label>
+          <input id="signup-name" type="text" placeholder="Your name" required>
+
+          <label for="signup-email">Email</label>
+          <input id="signup-email" type="email" placeholder="Email address" required>
+
+          <label for="signup-password">Password</label>
+          <input id="signup-password" type="password" placeholder="Create a password" required>
+
+          <label for="signup-confirm">Confirm password</label>
+          <input id="signup-confirm" type="password" placeholder="Confirm your password" required>
+
+          <button class="button button-red button-full" type="submit">Create account</button>
+        </form>
+
+        <p class="terms-copy">
+          By continuing, you agree to Pinterest's Terms of Service and Privacy Policy.
+        </p>
+        <p class="auth-switch">Already a member? <a href="#login">Log in</a></p>
+      </main>
+    </section>
+
+    <!-- PROFILE PAGE -->
+    <section class="page-view" id="profile">
+      <div class="page-content profile-content">
+        <section class="profile-summary">
+          <div class="profile-avatar">S</div>
+          <h1 id="profile-name">Your Name</h1>
+          <p class="profile-handle" id="profile-handle">@username · 0 followers</p>
+          <p class="profile-bio" id="profile-bio">Welcome to your Pinterest profile!</p>
+          <button class="button button-light" id="logout-button">Log out</button>
+        </section>
+
+        <nav class="profile-tabs">
+          <a class="profile-tab active" href="#created">Created</a>
+          <a class="profile-tab" href="#saved">Saved</a>
+        </nav>
+
+        <section class="gallery-section profile-gallery" id="created">
+          <div class="section-title-row"><h2>Created Pins</h2></div>
+          <div class="pin-gallery">
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=85" alt="Flowers">
+              <p class="pin-caption">Flowers for the kitchen table</p>
+            </article>
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=700&q=85" alt="Living room">
+              <p class="pin-caption">My dream reading nook</p>
+            </article>
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=700&q=85" alt="Summer style">
+              <p class="pin-caption">Easy summer layers</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="gallery-section" id="saved">
+          <div class="section-title-row"><h2>Saved Pins</h2></div>
+          <div class="pin-gallery">
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=85" alt="Outfit">
+              <p class="pin-caption">Pieces to wear on repeat</p>
+            </article>
+            <article class="pin-card">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=85" alt="Travel">
+              <p class="pin-caption">Places for the travel list</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Find your next favorite thing.</p>
+    <a href="#signup">Join Pinterest</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
